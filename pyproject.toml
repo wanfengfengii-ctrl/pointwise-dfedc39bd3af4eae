@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools"
+
+[project]
+name = "hipotwire"
+version = "1.0.0"
+description = "耐压台线路件（frame）打包与抗单字节故障的流式接收库"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "hipotwire" }]
+
+[tool.setuptools]
+packages = ["hipotwire"]
